@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-uruguaiana-city-law",
+ "host": "sapl.uruguaiana.rs.leg.br",
+ "city": "Uruguaiana",
+ "uf": "RS",
+ "code": "BR-RS-URUGUAIANA",
+ "slug": "brazil-uruguaiana-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "uruguaiana.rs.leg.br",
+ "laws": true
+}

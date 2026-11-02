@@ -1,0 +1,270 @@
+{
+ "country": {
+  "code": "BR-RS-URUGUAIANA",
+  "name": "Uruguaiana",
+  "slug": "brazil-uruguaiana-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Uruguaiana (SAPL)",
+   "email": "sapl@uruguaiana.rs.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Uruguaiana, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.uruguaiana.rs.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Uruguaiana, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Uruguaiana, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.uruguaiana.rs.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-05777": {
+   "label": "Lei nº 5.777, de 18 de setembro de 2024",
+   "title": "Dispõe sobre as Diretrizes Orçamentárias para o exercício financeiro de 2025 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/8827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-05777",
+   "short": "Lei 5777/2024",
+   "title": "Lei nº 5.777, de 18 de setembro de 2024",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/8827",
+   "first_law": "lei-2024-05777",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2024/8827/ldo_lei_5777.pdf",
+     "sha256": "407ee9f676214dfad5e08a9ce228c33e927aa1ab0a1582cb3876788a65e003b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI nº 5.777 - de 18 de setembro 2024.\nPROJETO DE LEI DE DIRETRIZES ORÇAMENTÁRIAS PARA 2025 Lei nº 5.777 - de 18 de setembro de 2024.\nDispõe sobre as diretrizes orçamentárias para o exercício financeiro de 2025 Ronnie Peterson Colpo Mello Prefeito Municipal Fernando Tarrago Vice-Prefeito Carlos R. S. Prudêncio Secretário Municipal de Planejamento Estratégico Marcelo Benites Parraga Secretário Municipal Adjunto de Planejamento Estratégico Jefferson Stecca Farezim Coordenação do Planejamento Orçamentário Carla Lais Grillo Alves Coordenação do Planejamento Orçamentário Lei nº 5.777/2024.\nDispõe sobre as diretrizes orçamentárias para o exercício financeiro de 2025 SUMÁRIO\nTÍTULO - Lei nº 5.777/2024;\n-Anexo I) Previsão da Receita e Despesa para 2025/2027;\n-Anexo I) a. Previsão da Receita por categoria econômica e origem;\n-Anexo I) b. Metodologia e parâmetros de cálculo das principais receitas e despesas;\n-Anexo I) c. metodologia e premissas de cálculo das principais receitas, origens e despesas;\n-Anexo I) d. previsão da despesa por categoria econômica;\n-Anexo II) Previsão da Receita Corrente Líquida para 2024;\n-Anexo III) Anexo de Metas Fiscais a, b e c;\n-Anexo III) d. Avaliação do cumprimento das metas fiscais do exercício anterior;\n-Anexo III) e. Metas atuais comparadas com as fixadas nos três exercícios anteriores;\n-Anexo III) f. Evolução do patrimônio líquido;\n-Anexo III) g. Origem e aplicação dos recursos obtidos com a alienação de ativos;\n-Anexo III) h. Estimativa e compensação da renúncia da receita;\n-Anexo III) i. Margem de expansão das despesas de caráter continuado;\n-Anexo IV) Anexo de Riscos Fiscais;\n-Anexo V) Relatórios dos projetos em andamento e posição sobre a situação de conservação do patrimônio público e providências a serem adotadas pelo Executivo (Lei Complementar n° 101, de 2000, art. 45, § único);\n-Anexo VI) Planejamento de despesas com pessoal- Quadro de cargos, empregos e funções com as previsões para 2024, nos termos do art.169 § 1° da Constituição Federal;\n-Anexo VII) Descrição dos Programas Governamentais/ Metas/ Custos;\n-Anexo VIII) Descrição das Unidades Executoras e Ações voltadas ao desenvolvimento do programa Governamental;\nRua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br LEI N.º 5.777 - de 18 de setembro de 2024.\nDispõe sobre as Diretrizes Orçamentárias para o exercício de 2025.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º São estabelecidas, em cumprimento ao disposto no § 2º, do art. 165, da Constituição Federal; no art. 113, da Lei Orgânica do Município; e na Lei Complementar Federal n.º 101, de 04 de maio de 2000, que \"Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências\", as diretrizes gerais para elaboração do orçamento do Município, relativas ao exercício de 2025, compreendendo:\nI - as diretrizes, objetivos e metas da administração para o exercício proposto, em conformidade com o plano plurianual;\nII - a estrutura, organização e diretrizes para a execução e alterações dos orçamentos do Município;\nIII - as disposições relativas às despesas com pessoal e encargos sociais;\nIV - as disposições sobre as alterações na legislação tributária; e\nV - as disposições relativas à dívida pública municipal.\nParágrafo único. Faz parte integrante desta Lei:\nI - previsão da Receita e Despesa para 2025/2027, contendo:\na) previsão da receita por categoria econômica e origem;\nb) metodologia e parâmetros de cálculo das principais receitas e despesas;\nc) metodologia e premissas de cálculo das principais receitas, origens e despesas;\nd) previsão da despesa por categoria econômica;\nII - previsão da Receita Corrente Líquida para 2025;\nIII - anexo de Metas Fiscais que conterá:\na) metas anuais de resultado nominal, primário e dívida pública para os exercícios de 2025/2027;\nb) memória e metodologia de cálculo do resultado primário;\nc) memória e metodologia de cálculo do resultado nominal;\nd) avaliação do cumprimento das metas fiscais do exercício anterior;\ne) metas fiscais atuais comparadas com as fixadas nos três exercícios anteriores;\nf) evolução do patrimônio líquido;\ng) origem e aplicação dos recursos obtidos com a alienação de ativos;\nh) estimativa e compensação da renúncia da receita;\ni) margem de expansão das despesas obrigatórias de caráter continuado;\nIV - anexo de Riscos Fiscais;\nRua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br\nV - relatório dos projetos em andamento e posição sobre a situação de conservação do patrimônio público e providências a serem adotadas pelo Executivo, de acordo com o parágrafo único, do art. 45, da Lei Complementar Federal n.º 101, de 2000;\nVI - planejamento de despesas com pessoal - Quadro de cargos, empregos e funções com as previsões para 2025, nos termos do § 1º, do art. 169, da Constituição Federal;\nVII - descrição dos Programas Governamentais/Metas/Custos;\nVIII - descrição das Unidades Executoras e Ações voltadas ao desenvolvimento do Programa Governamental; e\nIX - relação de Precatórios a serem pagos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS DIRETRIZES, OBJETIVOS E METAS\nArt. 2º As prioridades, em termos de programas, ações e respectivas metas físicas e financeiras para os exercícios de 2025/2027, assim como os detalhamentos dos programas e ações, são aqueles previstos no anexo de metas e prioridades.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os valores constantes no Anexo de metas e prioridades possuem caráter indicativo e não normativo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para efeitos de execução orçamentária os indicadores de desempenho, bem como as alterações nas ações relativas ao produto, a unidade de medida, destinação de recursos e a quantificação física, poderão ser alterados pelo Poder Executivo, devendo este comunicar as alterações ao Legislativo para efeitos de acompanhamento da execução orçamentária prevista no inciso II, do § 1º, do art. 166, da Constituição Federal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os códigos dos programas, ações (projetos, atividades e operações especiais) e localizadores de gasto deverão ser os mesmos utilizados no Plano Plurianual.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III A ESTRUTURA E ORGANIZAÇÃO DO ORÇAMENTO\n## Seção I Da Apresentação do Orçamento\nArt. 6º Os Orçamentos Fiscais e da Seguridade Social compreenderão a programação dos Poderes Executivo e Legislativo do Município, seus fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedades de economia mista e demais entidades em que o Município detenha, direta ou indiretamente, a maioria do capital social com direito a voto e que dela recebam recursos da Fazenda Municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Orçamento discriminará a despesa por órgão e unidade orçamentária, detalhada por categoria de programação até o nível de elementos de despesas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O projeto de lei orçamentária que o Poder Executivo encaminhará ao Legislativo será constituído de:\nI - tabelas explicativas da receita e da despesa do Município de forma integrada, inclusive metodologia e premissa de cálculos, nos termos do que dispõe o art. 12, da Lei Complementar Federal n.º 101, de 2000 e o art. 22, da Lei Federal n.º 4.320, de 17 de março Rua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br de 1964, que \"Estatui Normas Gerais de Direito Financeiro para elaboração e contrôle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal\";\nII - anexos orçamentários n.ºs 1, 2, 6, 7, 8 e 9 da Lei Federal n.º 4.320, de 1964;\nIII - descrição sucinta de cada unidade administrativa e de suas principais finalidades com indicação da respectiva legislação, de acordo com o parágrafo único, do art.\n22, da Lei Federal n.º 4.320, de 1964;\nIV - quadro discriminativo da receita por fontes e respectiva legislação, de acordo com o inciso III, do § 1º, do art. 2º, da Lei Federal n.º 4.320, de 1964;\nV - quadros demonstrativos da receita e planos de aplicação dos fundos especiais de acordo com o inciso I, do § 2º, do art. 2º, da Lei Federal n.º 4.320, de 1964;\nVI - demonstrativo da estimativa e compensação da renúncia da receita de acordo com o inciso II, do Art. 5º, da Lei Complementar Federal n.º 101, de 2000;\nVII - demonstrativo da margem de expansão das despesas obrigatórias de caráter continuado de acordo com o inciso II, do art. 5º, da Lei Complementar Federal n.º 101, de 2000;\nVIII - demonstrativo das aplicações nas Ações e Serviços Públicos de Saúde - ASPS;\nIX - demonstrativo das aplicações na Manutenção e Desenvolvimento do Ensino - MDE e Fundo de Desenvolvimento da Educação Básica - FUNDEB;\nX - relação dos compromissos (convênios e contratos) firmados para 2025 com os respectivos créditos orçamentários;\nXI - anexo de compatibilidade do orçamento com o anexo de metas fiscais de acordo com o inciso I, do art. 5º, da Lei Complementar Federal n.º 101, de 2000, contendo:\na) compatibilidade com o resultado primário;\nb) compatibilidade com o resultado nominal;\nXII - anexo demonstrativo da receita corrente líquida de acordo com o § 3º, do art. 12, da Lei Complementar Federal n.º 101, de 2000;\nXIII - anexo demonstrativo da despesa com pessoal do Executivo, do Legislativo e consolidado do Município;\nXIV - anexo demonstrativo dos limites do Poder Legislativo; e\nXV - anexo demonstrativo da receita e da despesa por destinação e fonte de recursos.\n§ 1º A mensagem que encaminhar o projeto de lei orçamentária conterá:\nI - exposição circunstanciada da situação econômico-financeira informando saldos de créditos especiais, situação esperada dos restos a pagar ao final do exercício e outros compromissos financeiros exigíveis; e\nII - justificativa (metodologia de cálculo) da estimativa e da fixação, respectivamente, da receita e da despesa.\n§ 2º O envio do projeto de lei, bem como os anexos orçamentários pelo Poder Executivo e o autógrafo elaborado pelo Poder Legislativo, deverão se dar, preferencialmente, em meio eletrônico.\n§ 3º O Poder Executivo colocará à disposição do Poder Legislativo, no mínimo 30 (trinta) dias antes do prazo final para encaminhamento de sua proposta orçamentária, os estudos e as estimativas das receitas tributárias e transferências arrecadadas e previstas até o Rua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br final do exercício corrente, bem como a previsão da receita corrente líquida prevista para o exercício a que se refere à proposta orçamentária e as respectivas memórias de cálculo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## Seção II Do Equilíbrio entre Receitas e Despesas\nArt. 9º A Lei orçamentária conterá reserva de contingência constituída de dotação global e corresponderá, na lei orçamentária a, no mínimo, 1,00% (um por cento) da receita corrente líquida prevista para o Município, destinada ao atendimento:\nI - de passivos contingentes - 0,50% (zero vírgula cinquenta por cento);\nII - de riscos e eventos fiscais imprevistos - 0,50% (zero vírgula cinquenta por cento):\na) 0,25% (zero vírgula vinte e cinco por cento) cobertura de créditos adicionais nos termos da Portaria n.º 163/2001 (artigo 8º) da Secretaria do Tesouro Nacional, e artigo 5º, inciso III da Lei Complementar n.º 101, de 2000;\nb) 0,25% (zero vírgula vinte e cinco por cento) para demais riscos e eventos fiscais.\nParágrafo único. A partir do dia 1º do mês de dezembro de 2025 a reserva de contingência poderá ser utilizada livremente como fonte de recursos para abertura de créditos adicionais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Para os efeitos do § 3º, do art. 16, da Lei Complementar Federal n.º 101, de 2000, são consideradas despesas irrelevantes aquelas cujos valores não ultrapassarem os limites a que se referem os incisos I e II, do art. 75, da Lei Federal n.º 14.133, 1º de abril de 2021, que trata da \"Lei de Licitações e Contratos Administrativos\".\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo elaborará e publicará, até trinta dias após a publicação da lei orçamentária, cronograma de desembolso mensal para o exercício, nos termos do art. 8º, da Lei Complementar Federal n.º 101, de 2000, com vistas a manter durante a execução orçamentária o equilíbrio entre as contas e a regularidade das operações orçamentárias, bem como garantir o atingimento das metas de resultado primário e nominal.\n§ 1º Para fins de elaboração da Programação Financeira e Cronograma de Desembolso do Poder Executivo, o Poder Legislativo e as entidades da Administração Indireta, em até dez dias da publicação da Lei Orçamentária, encaminharão ao Executivo a sua proposta parcial, para efeitos de integração.\n§ 2º As receitas previstas serão desdobradas, pelo Poder Executivo, em metas bimestrais de arrecadação por destinação de recursos com a especificação, em separado, das medidas de combate à evasão e à sonegação, da quantidade e valores de ações ajuizadas para cobrança da dívida ativa, bem como da evolução do montante dos créditos tributários passíveis de cobrança administrativa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Seção III Dos Recursos Correspondentes às Dotações Orçamentárias Compreendidas os Créditos Adicionais Destinados ao Poder Legislativo\nArt. 12. O Poder Legislativo do Município terá como limite de despesas em 2025, para efeito de elaboração de sua respectiva proposta orçamentária, a aplicação do percentual Rua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br de 6% (seis por cento) sobre a receita tributária e de transferências tributárias do Município arrecadadas em 2024, nos termos do art. 29-A, da Constituição Federal.\nParágrafo único. Em caso da não-elaboração do cronograma de desembolso, os duodécimos ao Legislativo se darão na forma de parcelas mensais iguais e sucessivas, respeitados, igualmente, os limites de que trata o caput.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O repasse financeiro relativo aos créditos orçamentários e adicionais será feito diretamente em conta bancária indicada pelo Poder Legislativo até o dia 20 de cada mês.\n§ 1º As arrecadações de imposto de renda retido na fonte, rendimentos de aplicações financeiras e outras que venham a ingressar nos cofres públicos por intermédio do Legislativo, serão contabilizadas no Executivo como receita municipal e, concomitantemente, como adiantamento de repasse mensal no Executivo e no Legislativo.\n§ 2º Ao final do exercício financeiro o saldo de recursos em disponibilidade do Legislativo será contabilizado no Fundo Especial da Câmara - FEC, conforme previsto na Lei n.º 4.060, de 24 de novembro de 2011, que \"Institui o Fundo Especial da Câmara Municipal de Uruguaiana - FEC, ou devolvido ao Poder Executivo, deduzidos os valores correspondentes ao saldo do passivo financeiro considerando-se somente as contas do Poder Legislativo, podendo, ainda, ser contabilizados como adiantamento de repasses do próximo exercício.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A Execução orçamentária do Legislativo será independente, mas integrada ao Executivo para fins de contabilização.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## Seção IV Das Normas Relativas ao Controle de Custos e Avaliação dos Resultados dos Programas Financiados com Recursos dos Orçamentos\nArt. 15. Os serviços de Contabilidade do Município organizarão sistema de custos que permita:\nI - mensurar os custos diretos e indiretos dos produtos relacionados às ações, programas, funções, subfunções, unidades administrativas e órgãos de governo; e\nII - a tomada de decisões gerenciais.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A avaliação dos programas de governo, nos termos da alínea \"e\", do inciso I, do art. 4º, da Lei Complementar Federal n.º 101, de 2000, se dará através da internet, no sítio oficial do Município, até 31 de março do exercício seguinte.\nParágrafo único. A avaliação dos resultados dos programas de governo consistirá em análise sobre o desempenho da gestão governamental através da movimentação dos indicadores de desempenho, conjugando-os com o custo das ações que integram os programas e a sua evolução, em termos de realização dos produtos das ações e o cumprimento de suas metas físicas, de forma que permita à administração e à fiscalização externa concluir sobre a eficiência das ações governamentais e a qualidade do gasto público.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## Seção V Da Disposição sobre Novos Projetos\nArt. 17. Além da observância das prioridades e metas de que trata esta Lei, a lei orçamentária e seus créditos adicionais, somente incluirão projetos novos após:\nI - tiverem sido adequadamente contemplados todos os projetos em andamento com recursos necessários ao término ou a obtenção de uma unidade completa; e Rua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br\nII - estiverem assegurados os recursos de manutenção do patrimônio público e, efetivamente, o Poder Público estiver adotando as medidas necessárias para tanto.\nParágrafo único. Não constitui infração a este artigo o início de novo projeto, mesmo possuindo outros projetos em andamento, caso haja suficiente previsão de recursos orçamentários e financeiros para o atendimento dos projetos em andamento e novos.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## Seção VI Da Transferência de Recursos para outros Entes\nArt. 18. O repasse de recursos para outros Entes deverá possuir convênio e quando necessária autorização legislativa.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## Seção VII Da Transferência de Recursos para as Entidades da Administração Indireta\nArt. 19. O Município poderá efetuar transferências financeiras, autorizadas em lei específica, conforme preconiza o inciso VIII, do art. 167, da Constituição Federal, a entidades da Administração Indireta até os limites necessários à manutenção das entidades ou investimentos previstos e que não haja suficiente disponibilidade financeira, respeitados os limites orçamentários das entidades.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. A lei orçamentária reservará recursos para a transferência financeira a consórcios públicos que fizer parte em conformidade com o respectivo contrato de rateio.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## Seção VIII Das Transferências de Recursos para o Setor Privado\nArt. 21. O repasse de recursos para outros Entes deverá possuir autorização legislativa e convênio.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O Município poderá efetuar transferências financeiras, autorizadas em lei específica, conforme preconiza o inciso VIII, do art. 167, da Constituição Federal, a entidades da Administração Indireta até os limites necessários à manutenção das entidades ou investimentos previstos e que não haja suficiente disponibilidade financeira, respeitados os limites orçamentários das entidades.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. A lei orçamentária reservará recursos para a transferência financeira a consórcios públicos que fizer parte em conformidade com o respectivo contrato de rateio.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. O A transferência de recursos a instituições privadas, ocorrerá de acordo com o imposto pela Lei Federal n.º 13.019, de 31 de julho de 2014, que \"Estabelece o regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil, em regime de mútua cooperação, para a consecução de finalidades de interesse público e recíproco, mediante a execução de atividades ou de projetos previamente estabelecidos em planos de trabalho inseridos em termos de colaboração, em termos de fomento ou em acordos de cooperação; define diretrizes para a política de fomento, de colaboração e de cooperação com organizações da sociedade civil; e altera as Leis n.ºs 8.429, de 2 de junho de 1992, e 9.790, de 23 de março de 1999\".\nRua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Somente será autorizada a transferência de recursos a título de auxílios ou contribuições a entidades privadas ou a pessoas físicas, se observadas às seguintes condições:\nI - declaração de funcionamento regular pelo período mínimo de seis meses;\nII - plano de aplicação dos recursos solicitados;\nIII - comprovação que a entidade não visa lucro e que os resultados são investidos para atender suas finalidades;\nIV - comprovação de que os cargos de direção não são remunerados;\nV - balanço e demonstrações contábeis do último exercício; e\nVI - comprovação de regularidade para com a Fazenda Municipal, a previdência social e o Fundo de Garantia.\n§ 1º Em caso de entidade beneficente de assistência social, educação ou saúde, nos termos da Lei Federal n.º 12.101, de 27 de novembro de 2009, exigir-se-á a referida certificação.\n§ 2º Em caso de pessoa física o pedido deverá conter, exclusivamente, o plano de aplicação com a motivação do pedido, documento de identidade e CPF do solicitante.\n§ 3º Ocorrendo o deferimento por parte do Executivo este solicitará, através de projeto de lei, com autorização formal ao Legislativo.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. A transferência de recursos públicos para cobrir déficits de pessoas jurídicas com a finalidade de conceder benefícios fiscais ou econômicos, além das condições fiscais previstas no art. 14, da Lei Complementar Federal n.º 101, de 2000, deverá ser autorizada por lei específica e, ainda, atender a uma das seguintes condições:\nI - a necessidade deve ser momentânea e recair sobre entidade cuja ausência de atuação do Poder Público possa justificar a sua extinção com repercussão social grave no Município;\nII - incentivo fiscal para a instalação e manutenção de empresas industriais, comerciais e de serviços, conforme autorização em Lei específica; e\nIII - no que se refere à concessão de empréstimos destinados a pessoas físicas e jurídicas, além do pagamento dos encargos financeiros de juros não inferiores a 12% (doze por cento) ao ano ou ao custo de captação, nos termos do que dispõe o art. 27, da Lei Complementar Federal n.º 101, de 2000, estes ficam condicionados ainda a:\na) formalização de contrato ou congênere;\nb) aprovação de projeto de investimentos pelo Poder Público;\nc) acompanhamento da execução.\nParágrafo único. Lei específica poderá, conforme possibilita o parágrafo único do art. 27, da Lei Complementar Federal n.º 101, de 2000, estabelecer subsídio para empréstimos de que trata o inciso III deste artigo.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## Seção IX Dos Créditos Adicionais\nArt. 27. Os projetos de lei relativos a créditos adicionais serão apresentados com a classificação da estrutura programática da mesma forma que apresentado na lei orçamentária anual, observado o art. 12, da Lei Complementar Federal n.º 101, de 2000.\nRua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br\n§ 1º Os créditos adicionais extraordinários que exigirem a criação de programa específico serão incluídos no Plano Plurianual e Lei de Diretrizes Orçamentárias, através de Decreto do Poder Executivo, dando imediato conhecimento ao Poder Legislativo.\n§ 2º Os créditos adicionais especiais e extraordinários, se abertos nos últimos quatro meses do exercício imediatamente anterior, poderão ser reabertos pelos seus saldos, no exercício a que se refere esta Lei, por decreto do Poder Executivo, mediante a indicação de recursos do exercício em que o crédito for aberto, desde que já exista previsão na lei que dispõe sobre o plano plurianual e no anexo de metas e prioridades desta Lei.\n§ 3º Acompanharão os projetos de lei relativos a créditos adicionais:\nI - as exposições dos motivos que os justifiquem; e\nII - memória de cálculo em caso de excesso de arrecadação ou superávit financeiro do exercício anterior, separando os recursos conforme sua destinação e fonte.\n§ 4º Os créditos adicionais com indicação de recursos compensatórios do Poder Legislativo, nos termos do inciso III, do § 1º, do art. 43, da Lei n.º 4.320, de 1964, serão abertos por Resolução, no âmbito daquele Poder.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## Seção X Da Transposição, Remanejamento e Transferência\nArt. 28. Autoriza o Poder Executivo, mediante decreto, a efetuar transposição, remanejamento e transferências de dotações orçamentárias, até o limite de 10% (dez por cento) da despesa total fixada.\n§ 1º A transposição, remanejamento e transferência são instrumentos de flexibilização orçamentária, diferenciando-se dos créditos adicionais que têm a função de corrigir o planejamento.\n§ 2º Para efeitos desta Lei entende-se como:\nI - Transposição - o deslocamento de excedentes de dotações orçamentárias de categorias de programação, até o nível de modalidade de aplicação, totalmente concluídas no exercício para outras incluídas como prioridade no exercício;\nII - Remanejamento - deslocamento de créditos e dotações relativos à extinção, desdobramento ou incorporação de unidades orçamentárias à nova unidade ou, ainda, de créditos ou valores de dotações relativas a servidores que haja alteração de lotação durante o exercício; e\nIII - Transferência - deslocamento permitido de dotações atribuídas a créditos orçamentários de um mesmo programa de governo.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DE CARÁTER CONTINUADO\n## Seção I Do Aproveitamento da Margem de Expansão das Despesas Obrigatórias de Caráter Continuado\nArt. 29. A compensação de que trata o § 2º, do art. 17, da Lei Complementar Federal n.º 101, de 2000, quando da criação ou aumento de despesas obrigatórias de caráter continuado, no âmbito dos Poderes Executivo, Administrações Indiretas e Poder Legislativo, Rua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br poderá ser realizada a partir do aproveitamento da respectiva margem de expansão de cada órgão ou entidade.\nParágrafo único. O Poder Legislativo e o Executivo, inclusive as entidades da Administração Indireta, manterão controles sobre os valores já aproveitados da margem de expansão.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## Seção II Das Despesas com Pessoal\nArt. 30. Os projetos de lei sobre criação ou transformação de cargos, bem como os relacionados a aumento de gastos com pessoal e encargos sociais deverão ser acompanhados de impacto orçamentário e financeiro com as seguintes informações:\nI - demonstrativo do cálculo de impacto orçamentário e financeiro que demonstre a situação orçamentária e financeira antes e depois da tomada de decisão sobre a nova despesa, para o exercício de implementação e dois exercícios seguintes;\nII - declaração do ordenador de despesas de que existe dotação suficiente e recursos financeiros para atendimento da despesa, com as premissas e metodologia de cálculo utilizadas, conforme estabelece o art. 16, da Lei Complementar Federal n.º 101, de 2000;\nIII - comprovação da não-afetação das metas fiscais para o exercício; e\nIV - medidas de compensação ou comprovação do aproveitamento da margem de expansão das despesas obrigatórias de caráter continuado.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Para fins de atendimento ao disposto no inciso II, do § 1º, do art. 169, da Constituição Federal, o planejamento relativo às admissões e aumentos remuneratórios da despesa com pessoal fica estabelecido nos termos do Anexo VI desta Lei.\n§ 1º A criação de novos cargos e aumentos remuneratórios deverão ser encaminhados ao legislativo em projeto de lei específica.\n§ 2º Até 30 dias do prazo previsto para envio do projeto de lei orçamentária ao poder legislativo, o poder executivo publicará, com base na situação vigente, tabela com os totais de cargos efetivos, comissionados e função de confiança integrantes do quadro geral de pessoal civil, demonstrando os quantitativos de cargos efetivos vagos e ocupados por servidores estáveis e não estáveis e os quantitativos de cargos em comissão e funções de confiança vagos e ocupados, comparando-os com os quantitativos do ano anterior e indicando as respectivas variações percentuais ocorridas.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. No exercício de 2025 a realização de serviço extraordinário, quando a despesa houver ultrapassado os 51,3% (cinquenta e um inteiros e três décimos por cento) e 5,7% (cinco inteiros e sete décimos por cento), respectivamente, no Poder Executivo e Legislativo, somente poderá ocorrer quando destinada ao atendimento de relevantes interesses públicos que ensejam situações emergenciais, de risco ou de prejuízo para a sociedade, dentre estes:\nI - situações de emergência ou calamidade pública;\nII - situações em que possam estar em risco à segurança de pessoas ou bens; e\nIII - a relação custo-benefício se revelar favorável em relação à alternativa possível em situações momentâneas.\nRua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA DO MUNICÍPIO\nArt. 33. Na política de administração tributária do Município ficam definidas as seguintes diretrizes para 2025, devendo, até o final do exercício atual, legislação específica dispor sobre:\na) concessão e/ou ampliação de incentivo fiscal de natureza tributária não considerada na estimativa da receita orçamentária, dependerá da realização de estudo do seu impacto orçamentário financeiro, com compensação revista no inciso II, do art. 14, da Lei Complementar Federal n.º 101, de 2000;\nb) cobrança de contribuição de melhoria para geradores de obras públicas do qual resulte valorização dos imóveis por ela beneficiados, através de lei específica para a obra;\nc) cobrança de contribuição para custeio da iluminação pública, compreendendo o consumo de energia destinada à iluminação de vias, logradouros e demais bens públicos, e a instalação, manutenção, melhoramento e expansão da rede da iluminação pública através de lei;\nd) cobrança de taxa de lixo, compreendendo a adequação e a atualização da taxa de coleta, remoção, transporte e destinação de resíduos;\ne) instituição do Fundo Municipal de Custeio dos Serviços de Coleta, Remoção, Transporte e Destinação de Resíduos e o Conselho Fiscal;\nf) cobrança de taxas de serviços, compreendendo a adequação e atualização das mesmas;\ng) cobrança de IPTU, compreendendo a atualização da planta de valores de terrenos - PVT, e ampliação da zona urbana municipal; e\nh) cobrança de ISSQN, compreendendo a substituição tributária do ISSQN retido pela União e Estado e serviços prestados por administradoras de cartão de crédito.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS METAS FISCAIS\nArt. 34. As metas de resultado fiscal nominal e primário, fixadas nesta Lei:\nI - serão atualizadas pela lei orçamentária anual; e\nII - em sua execução admite-se variação em seu cumprimento em até 20% (vinte por cento) das metas fixadas.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. A limitação de empenho e movimentação financeira de que trata o art. 9º, da Lei Complementar Federal n.º 101, de 2000, será efetivada, separadamente, por cada Poder do Município.\n§ 1º Constitui critérios para a limitação de empenho e movimentação financeira, a seguinte ordem de prioridade:\nI - no Poder Executivo:\na) diárias;\nb) serviço extraordinário;\nc) convênios;\nd) realização de obras;\ne) redução de despesas com aquisição de equipamentos e material permanente.\nRua 15 de Novembro, 1882 - Uruguaiana - RS - CEP 97501-532 Fone: (55) 3911-3075 - Ramal: 3144 - e-mail: secad@uruguaiana.rs.gov.br - www.uruguaiana.rs.gov.br\nII - no Poder Legislativo:\na) diárias;\nb) realização de serviço extraordinário.\n§ 2º Em não sendo suficiente ou inviável sob o ponto de vista de administração, a limitação de empenho poderá ocorrer sobre outras despesas, com exceção:\nI - das despesas com pessoal e encargos; e\nII - das despesas necessárias para o atendimento à saúde da população e ao atendimento do mínimo constitucional na manutenção e desenvolvimento do ensino.\n§ 3º Na hipótese da ocorrência do disposto no caput deste artigo, o Poder Executivo comunicará ao Legislativo, até o vigésimo dia do mês subsequente ao final do bimestre, acompanhado dos parâmetros adotados e das estimativas de receitas e despesas, o montante que caberá a cada um na limitação do empenho e da movimentação financeira.\n§ 4º O Legislativo, com base na comunicação de que trata o parágrafo anterior publicará ato, até o final do mês em que ocorreu a comunicação, estabelecendo os montantes a serem limitados de empenho e movimentação financeira.\n§ 5º Não ocorrendo à limitação de empenho e movimentação financeira de que trata este artigo, fica a cargo da coordenação do sistema de controle interno a comunicação ao Tribunal de Contas do Estado, conforme atribuição prevista no caput e inciso I, do art. 59, da Lei Complementar Federal n.º 101, de 2000 e no § 1º, do art. 74, da Constituição Federal.\n§ 6º Cessada a causa da limitação referida neste artigo, ainda que parcial, a recomposição das dotações cujos empenhos foram limitados serão de forma proporcional às reduções efetivadas.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES FINAIS\nArt. 36. O Poder Executivo e Legislativo manterão sistema integrado de execução, fiscalização e acompanhamento do orçamento que permita o cumprimento do inciso II, do § 1º, do art. 166, da Constituição Federal.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Para fins de cumprimento do art. 62, da Lei Complementar Federal n.º 101, de 2000, fica o Município autorizado a firmar convênio ou congêneres, com a União ou o Estado, comunicando ao Poder Legislativo quando da realização dos mesmos.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Se a Lei de Diretrizes Orçamentárias não for publicada até 31 de dezembro de 2024, até que esta ocorra, a programação dele constante poderá ser executada para o atendimento de despesas correntes da Administração do Poder Executivo e Legislativo, bem como das entidades da Administração Indireta, nos limites estritamente necessários para a manutenção dos serviços essenciais e que estejam contemplados nas ações de que trata esta Lei.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.777, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
