@@ -1,0 +1,487 @@
+{
+ "country": {
+  "code": "BR-RS-URUGUAIANA",
+  "name": "Uruguaiana",
+  "slug": "brazil-uruguaiana-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Uruguaiana (SAPL)",
+   "email": "sapl@uruguaiana.rs.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Uruguaiana, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.uruguaiana.rs.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Uruguaiana, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Uruguaiana, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.uruguaiana.rs.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "9 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2019-05080": {
+   "label": "Lei nº 5.080, de 11 de outubro de 2019",
+   "title": "Dispõe sobre o atendimento preferencial às pessoas com fibromialgia nos locais que especifica.",
+   "kind": "law",
+   "enacted": "2019-10-11",
+   "published": "2019-10-15",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05079": {
+   "label": "Lei nº 5.079, de 11 de outubro de 2019",
+   "title": "Institui a Semana de Conscientização sobre a Fibromialgia no Município de Uruguaiana.",
+   "kind": "law",
+   "enacted": "2019-10-11",
+   "published": "2019-10-15",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6686",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05077": {
+   "label": "Lei nº 5.077, de 8 de outubro de 2019",
+   "title": "Autoriza o Município a desafetar imóveis e a proceder à concessão de direito real de uso, à Fraternidade Espírita Rochester, conforme que menciona.",
+   "kind": "law",
+   "enacted": "2019-10-08",
+   "published": "2019-10-09",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6684",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05076": {
+   "label": "Lei nº 5.076, de 8 de outubro de 2019",
+   "title": "Dá nova redação ao artigo 1º, da Lei n.º 4.998, de 26 de dezembro de 2018, que autoriza o Município a desafetar e alienar, por meio de concorrência pública, os imóveis que menciona, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-10-08",
+   "published": "2019-10-09",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6683",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05075": {
+   "label": "Lei nº 5.075, de 8 de outubro de 2019",
+   "title": "Reconhece o valor histórico e cultural da Identidade da Nação Pampa.",
+   "kind": "law",
+   "enacted": "2019-10-08",
+   "published": "2019-10-09",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6682",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05074": {
+   "label": "Lei nº 5.074, de 30 de setembro de 2019",
+   "title": "Denomina-se Profª. Denise Clausell a nova Escola de Educação Infantil, localizada no Bairro Santo Inácio, em Uruguaiana.",
+   "kind": "law",
+   "enacted": "2019-09-30",
+   "published": "2019-10-01",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6681",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05073": {
+   "label": "Lei nº 5.073, de 23 de setembro de 2019",
+   "title": "Autoriza a abertura de crédito adicional especial, no Orçamento vigente, no valor de R$ 290.806,44.",
+   "kind": "law",
+   "enacted": "2019-09-23",
+   "published": "2019-09-24",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6680",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-05071": {
+   "label": "Lei nº 5.071, de 23 de setembro de 2019",
+   "title": "Autoriza a abertura de crédito adicional suplementar, no Orçamento vigente, no valor de R$ 6.032.000,00.",
+   "kind": "law",
+   "enacted": "2019-09-23",
+   "published": "2019-09-24",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6678",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2019-00025": {
+   "label": "Lei Complementar nº 25, de 12 de setembro de 2019",
+   "title": "Estabelece as normas e as diretrizes para consolidação de leis municipais.",
+   "kind": "law",
+   "enacted": "2019-09-12",
+   "published": "2019-09-13",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6657",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2019-05080",
+   "short": "Lei 5080/2019",
+   "title": "Lei nº 5.080, de 11 de outubro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6687",
+   "first_law": "lei-2019-05080",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-15",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6687/lei_no_5.080.pdf",
+     "sha256": "148f4a591713fb67106fa24a4f6869c9008627ea35c3953f85a7388ebe19ab17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.080 - de 11 de outubro de 2019.\nDispõe sobre o atendimento preferencial às pessoas com Fibromialgia, nos locais que especifica.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, e de proposição do Vereador Irani Coelho Fernandes, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Ficam os órgãos públicos, empresas públicas, empresas concessionárias de serviços públicos e empresas privadas, localizadas no Município de Uruguaiana, obrigadas a dispensar, durante todo o horário de expediente, atendimento preferencial às pessoas com Fibromialgia.\nParágrafo único. Os descritos no caput deste artigo, do setor público ou privado, deverão incluir as pessoas com Fibromialgia nas filas de atendimento preferencial já destinadas aos idosos, gestantes e pessoas com deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A identificação dos beneficiários se dará por meio de cartão expedido, gratuitamente, pelo Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o O Chefe do Poder Executivo regulamentará a presente Lei, no que couber, no prazo de sessenta dias, contados de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 11 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.080, de 11 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05079",
+   "short": "Lei 5079/2019",
+   "title": "Lei nº 5.079, de 11 de outubro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6686",
+   "first_law": "lei-2019-05079",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-15",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6686/lei_no_5.079.pdf",
+     "sha256": "c478300714b1dd1e369f6d082c5320b19f6dd992028b1c591c8d1fe79851f4b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.079 - de 11 de outubro de 2019.\nInstitui a Semana de Conscientização sobre a Fibromialgia no Município de Uruguaiana.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, e de proposição do Vereador Irani Coelho Fernandes, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Institui a Semana de Conscientização sobre a Fibromialgia, a ser realizada anualmente, na semana que inclua o dia 12 de maio, no Município de Uruguaiana.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o A Semana Municipal de Conscientização sobre a Fibromialgia, terá por objetivo:\nI - contribuir com o debate sobre a conscientização da doença crônica Fibromialgia;\nII - envolver a sociedade em encontros, reuniões e palestras relacionadas à conscientização sobre a Fibromialgia;\nIII - envolver amplamente as organizações e movimentos com relação direta a conscientização sobre a Fibromialgia; e\nIV - estimular a participação de toda sociedade uruguaianense, conscientizando o maior número de munícipes sobre a Fibromialgia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 11 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.079, de 11 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05077",
+   "short": "Lei 5077/2019",
+   "title": "Lei nº 5.077, de 8 de outubro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6684",
+   "first_law": "lei-2019-05077",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-09",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6684/lei_no_5.077.pdf",
+     "sha256": "d461eb964c7aa9c5e52b0682b76f7bd495644abef3496b869b02f58b5895daa8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.077 - de 8 de outubro de 2019.\nAutoriza o Município a desafetar imóveis e a proceder à concessão de direito real de uso, à Fraternidade Espírita Rochester, conforme menciona.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Município a desafetar os seguintes imóveis: Um prédio de alvenaria sob n.o 2944, da rua General Vitorino, com suas dependências e benfeitorias, e o respectivo terreno constituído de partes n.o 7, da Quadra n.o 182, medindo 8,70 m (oito vírgula setenta metros) de frente Leste sobre o alinhamento da rua General Vitorino por 66,00 m (sessenta e seis metros) de extensão da frente aos fundos; confrontando: ao Norte com partes do mesmo terreno n.o 7; ao Sul com o terreno n.o 8; ao Oeste com parte do terreno n.o 21, distante 44,10 m (quarenta e quatro vírgula dez metros) da esquina da rua Prado Lima. Quarteirão das ruas General Vitorino, Prado Lima, Íris Valls e Gregório Beheregaray Filho, matrícula n.o 16.879, livro 2, do Registro de Imóveis da Comarca de Uruguaiana, objeto de desapropriação nos termos do Decreto n.o 172, de 11 de setembro de 2007.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Proceder, por interesse público relevante, a concessão de direito real de uso, dos imóveis acima descritos, com amparo o que preceitua o artigo 15, da Lei Orgânica do Município, à Fraternidade Espírita Rochester, Casa de preservação da vida, CNPJ sob n.o 93.239.705/0001-47, com Estatuto Social registrado no Registro Civil das Pessoas Jurídicas, às folhas 196, sob n.o 324, da Comarca de Uruguaiana/RS, entidade Declarada de Utilidade Pública conforme Lei n.o 4.098, de 15 de maio de 2012, com documentação apensada ao Processo Administrativo protocolado sob n.º 8951/04/2019.\nParágrafo único. O prédio de alvenaria construído no terreno descrito no artigo 1o, objetos da permissão de uso mediante Decreto n.o 312/2018, foi totalmente reconstruído a expensas da associação, com aprovação do Município, conforme registro fotográfico, anexo ao supracitado Processo Administrativo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Nos imóveis, objeto desta concessão de direito real de uso, a Fraternidade Espírita Rochester manterá sua sede social destinada ao atendimento de suas finalidades estatutárias.\n§ 1o Fica autorizada a ligação de água, energia elétrica ou outros serviços, em nome da associação beneficiada, junto às concessionárias no Município.\n§ 2o As despesas decorrentes do disposto no parágrafo anterior, bem como as de manutenção, taxas ou quaisquer outras que venham a incidir sobre o imóvel correrão por conta da beneficiada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Fica expressamente proibida a transferência dos imóveis, ora concedidos, para terceiros, a qualquer título ou pretexto, ou por descumprimento das finalidades a que se destina, sob pena de reversão imediata da área e benfeitorias ao patrimônio público municipal, sem qualquer indenização ou ressarcimento por parte do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação, tendo seus efeitos a partir da averbação no Cartório de Registro de Imóveis da Comarca de Uruguaiana/RS.\nGabinete do Prefeito, em 8 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.077, de 8 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05076",
+   "short": "Lei 5076/2019",
+   "title": "Lei nº 5.076, de 8 de outubro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6683",
+   "first_law": "lei-2019-05076",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-09",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6683/lei_no_5.076.pdf",
+     "sha256": "237c4b0fbd17d9c4b5b0ee5b5f5e60ef2396128cffb46ac39b421722ae7188bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.076 - de 8 de outubro de 2019.\nDá nova redação ao artigo 1o, da Lei n.o 4.998, de 26 de dezembro 2018, que autoriza o Município a desafetar e alienar, por meio de concorrência pública, os imóveis que menciona, e dá outras providências.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o O artigo 1º, da Lei n.º 4.998, de 26 de dezembro de 2018, que autoriza o Município a desafetar e alienar, por meio de concorrência pública, os imóveis que menciona, e dá outras providências, passa a vigorar com a seguinte redação:\n\"Art. 1o Autoriza o Poder Executivo a proceder à desafetação, para posterior alienação, do imóvel de sua propriedade, assim descrito: Um terreno constituído de dezesseis lotes da quadra, A-2, do Loteamento Jardim do Salso, nesta cidade, com área total de 4.800,00m² (quatro mil e oitocentos metros quadrados), conforme registro de imóvel fls. 01 matrícula 31.575, com descrição de cada lote na certidão, com avaliação individual que totaliza o montante de R$ 1.056.866,59, conforme segue:\nI - Lote n.º 1 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nII - Lote n.º 2 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nIII - Lote n.º 3 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nIV - Lote n.º 4 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nV - Lote n.º 5 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nVI - Lote n.º 6 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nVII - Lote n.º 7 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nVIII - Lote n.º 8 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nIX - Lote n.º 9 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nX - Lote n.º 10 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nXI - Lote n.º 11 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nXII - Lote n.º 12 - Área 300,00 m2 = Valor do terreno R$ 64.137,00;\nXIII - Lote n.º 13 - Área 330,76 m2 = Valor do terreno R$ 70.713,18;\nXIV - Lote n.º 14 - Área 336,00 m2 = Valor do terreno R$ 71.833,44;\nXV - Lote nº 15 - Área 328,72 m2 = Valor do terreno R$ 70.277,05; e\nXVI - Lote nº 16 - Área 348,00 m2 = Valor do terreno R$ 74.398,92.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 8 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.076, de 8 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05075",
+   "short": "Lei 5075/2019",
+   "title": "Lei nº 5.075, de 8 de outubro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6682",
+   "first_law": "lei-2019-05075",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-09",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6682/lei_no_5.075.pdf",
+     "sha256": "1eca135e8c88196dffa8de8b65eee3e7686827586d2e953ba687b3e0f07c52ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.075 - de 8 de outubro de 2019.\nReconhece o valor histórico e cultural da Identidade da Nação Pampa.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, e de proposição do Vereador Carlos Alberto Delgado de David, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Reconhece como de relevante valor histórico e cultural a Identidade da Nação Pampa.\nParágrafo único. Para efeito desta Lei, entende-se Identidade da Nação Pampa o conjunto de particularidades de sua natureza história e vocação de paisagem, bem como seu tipo de humano com múltiplas etnias e ética singular, mantenedor de uma cultura de ofícios, de sabedoria e conhecimento imateriais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Público Municipal apoiará a promoção do valor histórico e cultural da Identidade da Nação Pampa, de todas as formas que lhe for possível.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 8 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.075, de 8 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05074",
+   "short": "Lei 5074/2019",
+   "title": "Lei nº 5.074, de 30 de setembro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6681",
+   "first_law": "lei-2019-05074",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-01",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6681/lei_no_5.074.pdf",
+     "sha256": "62fce343d97615a1423dc79e63f3043b804b71d162bbff02b0886c1159c206d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.074 - de 30 de setembro de 2019.\nDenomina Profa. Denise Clausell a nova Escola de Educação Infantil, localizada no Bairro Santo Inácio, em Uruguaiana.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, e de proposição do Vereador Carlos Alberto Delgado de David, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Denomina Profa. Denise Clausell a nova Escola de Educação Infantil, localizada no Bairro Santo Inácio, em Uruguaiana.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 30 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.074, de 30 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05073",
+   "short": "Lei 5073/2019",
+   "title": "Lei nº 5.073, de 23 de setembro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6680",
+   "first_law": "lei-2019-05073",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-24",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6680/lei_no_5.073.pdf",
+     "sha256": "247a2bb9682c4fe5c7f69f713232f83153e542bbe5a4ed40d9a29637fe4cbbf3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.073 - de 23 de setembro de 2019.\nAutoriza a abertura de crédito adicional especial, no Orçamento vigente, no valor de R$ 290.806,44.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza a abertura de crédito adicional especial, no Orçamento vigente no valor de R$ 290.806,44, com a classificação abaixo descrita, códigos:\n09.01 - Secretaria Municipal de Educação.\n1236106118.024 - Garantia de Transporte aos Servidores Público Municipais e Estagiários que Residem na Sede do Município e Atuam nas Escolas Municipais do Meio Rural.\n33909300 - Indenizações e Restituições (4601).\nFonte de Recuso: 0020 MDE.\nVALOR: ................................................................................................ R$ 21.056,44 27.02 - Fundo Municipal de Meio Ambiente.\n1854118148.069 - Fiscalização E Licenciamento Ambiental.\n44905100 - Obras E Instalações (4577).\nFonte de Recuso: 0001 Livre.\nVALOR: ................................................................................................ R$ 147.750,00 1854218118.066 - Bem Estar Animal.\n33903000 - Material de Consumo (4599).\nFonte de Recuso: 0001 Livre.\nVALOR: ................................................................................................ R$ 60.000,00 33903900 - Outros Serviços de Terceiros Pessoa Jurídica (4600).\nFonte de Recuso: 0001 Livre.\nVALOR: ................................................................................................ R$ 62.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Servirá de recurso para atendimento das despesas de que trata o artigo anterior a redução da seguinte dotação:\n09.01 - Secretaria Municipal de Educação.\n1236106118.024 - Garantia de Transporte aos Servidores Público Municipais e Estagiários que Residem na Sede do Município e Atuam nas Escolas Municipais do Meio Rural.\n33903900 - Outros Serviços de Terceiros Pessoa Jurídica (285).\nFonte de Recuso: 0020 MDE.\nVALOR: ................................................................................................ R$ 21.056,44 Aporte financeiro vinculado ao Fundo de Meio Ambiente, repassado a conta n.º 17773-3, Agência 0450, Banco do Brasil, no:\nVALOR: ................................................................................................ R$ 269.750,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 23 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.073, de 23 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-05071",
+   "short": "Lei 5071/2019",
+   "title": "Lei nº 5.071, de 23 de setembro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6678",
+   "first_law": "lei-2019-05071",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-24",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6678/lei_no_5.071.pdf",
+     "sha256": "b40cf706f8fe129385685a65da6c52ce282b815fe757bb1aa7444b133193f7f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 5.071 - de 23 de setembro de 2019.\nAutoriza a abertura de crédito adicional suplementar, no Orçamento vigente, no valor de R$ 6.032.000,00.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza a abertura de crédito adicional suplementar, no Orçamento vigente no valor de R$ 6.032.000,00, com a classificação abaixo descrita, códigos:\n04.01 - Procuradoria Geral do Município.\n0406102512.887 - Pagamento de títulos, RPV, Precatórios.\n33909100 - Sentenças Judiciais (60).\nVALOR: ............................................................................................. R$ 1.485.514,55 05.05 - Gestão de Pessoal.\n04122052352.881 - Folha de Pagamento.\n31900800 - Outros Benefícios Assistenciais do Servidor (80).\n31901300 - Obrigações Patronais (82).\nVALOR: ............................................................................................. R$ 55.000,00 33904900 - Auxílio Transporte (85).\nVALOR: ............................................................................................. R$ 20.000,00 06.01 - Secretaria Municipal de Fazenda.\n0412303102.884 - Manutenção da Secretaria de Fazenda.\n33903900 - Outros Serviços de Terceiros Pessoa Jurídica (98).\nVALOR: ............................................................................................. R$ 43.909,79 33904000 - Serviços de Tecnologia da Informação e Comunicação (4209).\nVALOR: ............................................................................................. R$ 32.575,66 07.03 - Fundo Municipal de Saúde.\n1030115206.148 - Prover e Assegurar a Assistência Básica de Saúde no Atendimento ao Cidadão.\n31901100 - Vencimentos e Vantagens Fixas Pessoal Civil (4007).\nFonte de Recuso: 4500 CUSTEIO Atenção Básica.\n33903000 - Material de Consumo (4012).\nFonte de Recuso: 4500 CUSTEIO Atenção Básica.\n33903900 - Outros Serviços de Terceiros Pessoa Jurídica (4014).\nFonte de Recuso: 4500 CUSTEIO Atenção Básica.\n1030115446.172 - Acompanhar e Fiscalizar o Serviço Prestado aos Usuários ao Serviço.\nFonte de Recuso: 0040 ASPS.\nVALOR: ............................................................................................. R$ 2.500.000,00 1030215246.152 - Acompanhar e Fiscalizar o Serviço Prestado aos Usuários do Serviço.\n33903900 - Outros Serviços de Terceiros Pessoa Jurídica (4581).\nFonte de Recuso: 0040 ASPS.\n1030415296.157 - Fiscalização de Vigilância Sanitária.\n33901400 - Diárias Civil (4087).\nFonte de Recuso: 4502 CUSTEIO Vigilância em Saúde.\nVALOR: ............................................................................................. R$ 10.000,00 33903300 - Passagens e Despesas com Locomoção (4089).\nFonte de Recuso: 4502 CUSTEIO Vigilância em Saúde.\n1030215236.151 - Implementar os Serviços Especializados Existentes na Secretaria Municipal de Saúde.\n33901400 - Diárias Civil (4046).\nFonte de Recuso: 4501 CUSTEIO Atenção de Media e Alta Complexidade Ambulatorial e Hospitalar.\nVALOR: ............................................................................................. R$ 20.000,00 33909300 - Indenizações e Restituições (4347).\nFonte de Recuso: 4501 CUSTEIO Atenção de Media e Alta Complexidade Ambulatorial e Hospitalar.\nVALOR: ............................................................................................. R$ 20.000,00 1030115416.169 - Melhoria do Acesso e Qualidade da Atenção Básica.\n33904000 - Serviços de Tecnologia da Informação e Comunicação (4201).\nFonte de Recuso: 0040 ASPS Fonte de Recuso: 0040 ASPS.\nVALOR: ............................................................................................. R$ 40.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Servirá de recurso para atendimento das despesas de que trata o artigo anterior as reduções das seguintes dotações:\n05.05 - Gestão de Pessoal.\n04122052352.881 - Folha de Pagamento.\n31911300 - Obrigações Patronais (3629).\n06.01 - Secretaria Municipal de Fazenda.\n0412303102.884 - Manutenção da Secretaria de Fazenda.\n33901400 - Diárias Civil (93).\n33903300 - Passagens e Despesas com Locomoção (95).\n33903500 - Serviços de Consultoria (96).\n33903600 - Outros Serviços de Terceiros Pessoa Física (97).\n44905200 - Equipamentos e Material Permanente (101).\nVALOR: ............................................................................................... R$ 10.000,00 07.03 - Fundo Municipal de Saúde.\n1012815496.177 - Melhoria do Acesso e Qualidade da Atenção Básica.\n31911300 - Obrigações Patronais (3641).\nFonte de Recuso: 0040 ASPS.\nVALOR: ............................................................................................. R$ 2.650.000,00 33904600 - Auxílio Alimentação (4005).\nFonte de Recuso: 0040 ASPS.\n1030415296.157 - Fiscalização de Vigilância Sanitária.\n31901100 - Vencimentos e Vantagens Fixas Pessoal Civil (4086).\nFonte de Recuso: 4502 CUSTEIO Vigilância em Saúde.\nVALOR: ............................................................................................. R$ 15.000,00 1030215236.151 - Implementar os Serviços Especializados Existentes na Secretaria Municipal de Saúde.\n33903900 - Outros Serviços de Terceiros Pessoa Jurídica (4050).\nFonte de Recuso: 4501 CUSTEIO Atenção de Media e Alta Complexidade Ambulatorial e Hospitalar.\nVALOR: ............................................................................................. R$ 40.000,00 21.01 - Secretaria Municipal de Desenvolvimento Econômico.\n2060821048.078 - Desenvolvimento Tecnológico Agropecuário - CAM.\n33903000 - Material de Consumo (413).\nVALOR: ............................................................................................. R$ 20.000,00 44905100 - Obras e Instalações (419).\nVALOR: ............................................................................................. R$ 10.000,00 44905200 - Equipamentos e Material Permanente (420).\nVALOR: ............................................................................................. R$ 11.400,00 2060821048.079 - Diversificação da Agricultura Familiar.\n33903000 - Material de Consumo (421).\nVALOR: ............................................................................................. R$ 30.000,00 44905100 - Obras e Instalações (422).\nVALOR: ............................................................................................. R$ 14.000,00 44905200 - Equipamentos e Material Permanente (423).\nVALOR: ............................................................................................. R$ 41.000,00 2266121028.076 - Melhoria dos Serviços e Ambiente de Negócios.\n33903000 - Material de Consumo (424).\nVALOR: ............................................................................................. R$ 10.000,00 44905200 - Equipamentos e Material Permanente (427).\n2269121008.071 - Manutenção da SEMUDE - Gabinete e Setores de Administração.\n33901400 - Diárias Civil (428).\nVALOR: ............................................................................................. R$ 20.000,00 33903000 - Material de Consumo (429).\n33903300 - Passagens e Despesas com Locomoção (430).\nVALOR: ............................................................................................. R$ 18.000,00 VALOR: ............................................................................................. R$ 34.000,00 44905100 - Obras e Instalações (436).\nVALOR: ............................................................................................. R$ 80.000,00 44905200 - Equipamentos e Material Permanente (437).\nVALOR: ............................................................................................. R$ 20.000,00 2369421067.026 - Desenvolvimento do Agronegócio no Município.\n44905100 - Obras e Instalações (481).\n22.01 - Secretaria Municipal de Segurança, Trânsito, Transporte e Mobilidade Urbana.\n0618122048.085 - Modernização e Manutenção das Ações da ROMU.\n44905200 - Equipamentos e Material Permanente (501).\nVALOR: ............................................................................................. R$ 30.000,00 0618322018.082 - Modernização e Manutenção da Secretaria de Segurança, Trânsito, Transporte e Mobilidade Urbana. Disponibilização de Programas de Educação e Capacitação Técnica.\n33904700 - Obrigações Tributárias e Contributivas (509).\n44905200 - Equipamentos e Material Permanente (511).\nVALOR: ............................................................................................. R$ 30.000,00 0618322038.084 - Trânsito Seguro.\n44905200 - Equipamentos e Material Permanente (516).\nVALOR: ............................................................................................. R$ 40.000,00 1545122007.021 - Via Legal.\nVALOR: ............................................................................................. R$ 40.000,00 1545122007.022 - Projeto Boa Praça.\nVALOR: ............................................................................................. R$ 30.000,00 1545322028.083 - Parada Legal e Acessível.\n23.01 - Secretaria Municipal de Esporte, Cultura e Lazer.\n1339223004.114 - Garantir Espaços Culturais e de Lazer a População.\n33903600 - Outros Serviços de Terceiros Pessoa Física (526).\nVALOR: ............................................................................................. R$ 11.000,00 33904000 - Serviços de Tecnologia da Informação e Comunicação (4173).\nVALOR: ............................................................................................. R$ 10.000,00 33904700 - Obrigações Tributárias e Contributivas (528).\n44905100 - Obras e Instalações (530).\nVALOR: ............................................................................................. R$ 10.000,00 44905200 - Equipamentos e Material Permanente (531).\nVALOR: ............................................................................................. R$ 70.000,00 2781223014.115 - Manutenção da Estrutura Administrativa da SMELC.\n33903100 - Premiações Culturais, Artísticas, Desportivas e Outras (534).\nVALOR: ............................................................................................. R$ 40.000,00 33903600 - Outros Serviços de Terceiros Pessoa Física (536).\nVALOR: ............................................................................................. R$ 47.000,00 33904000 - Serviços de Tecnologia da Informação e Comunicação (4175).\nVALOR: ............................................................................................. R$ 10.000,00 2781223024.116 - Desenvolver ações Esportivas, Lazer e Educacional. Implantação de Incentivos a Eventos e Atividades Artísticos e Culturais da Cultura Gaúcha.\n33903000 - Material de Consumo (540).\nVALOR: ............................................................................................. R$ 80.000,00 33903600 - Outros Serviços de Terceiros Pessoa Física (541).\nVALOR: ............................................................................................. R$ 33.000,00 33904700 - Obrigações Tributárias e Contributivas (543).\nAporte financeiro vinculado ao CUSTEIO Atenção Básica (4500), repassado a conta n.º 624063-5, Agência 2844 - Caixa Econômica Federal, no:\nVALOR: ............................................................................................. R$ 1.200.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 23 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.071, de 23 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2019-00025",
+   "short": "LC 25/2019",
+   "title": "Lei Complementar nº 25, de 12 de setembro de 2019",
+   "url": "https://sapl.uruguaiana.rs.leg.br/norma/6657",
+   "first_law": "lc-2019-00025",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-13",
+     "source_url": "https://sapl.uruguaiana.rs.leg.br/media/sapl/public/normajuridica/2019/6657/lei_complementar_no_25.pdf",
+     "sha256": "bff00a32f3ff76cdc14afac4776216dfb2961212d6829fdb49e854accc3421de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N.º 25 - de 12 de setembro de 2019.\nEstabelece as normas e as diretrizes para consolidação de leis municipais.\nO PREFEITO MUNICIPAL DE URUGUAIANA:\nFaço saber, em cumprimento ao disposto no artigo 96, inciso IV, da Lei Orgânica do Município, que a Câmara Municipal de Uruguaiana aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o As leis municipais serão reunidas em codificações e consolidações, integradas por volumes contendo matérias conexas ou afins, constituindo em seu todo a Consolidação da Legislação Municipal.\n§ 1o A consolidação consistirá na integração de todas as leis pertinentes a determinada matéria num único diploma legal, revogando-se formalmente as leis incorporadas à consolidação, sem modificação do alcance nem interrupção da força normativa dos dispositivos consolidados.\n§ 2o Preservando-se o conteúdo normativo original dos dispositivos consolidados, poderão ser feitas as seguintes alterações nos projetos de lei de consolidação:\nI - introdução de novas divisões do texto legal base;\nII - diferente colocação e numeração dos artigos consolidados;\nIII - fusão de disposições repetitivas ou de valor normativo idêntico;\nIV - atualização da denominação de órgãos e entidades da administração pública;\nV - atualização de termos antiquados e modos de escrita ultrapassados;\nVI - atualização do valor de penas pecuniárias, com base em indexação padrão;\nVII - eliminação de ambiguidades decorrentes do mau uso do vernáculo;\nVIII - homogeneização terminológica do texto;\nIX - supressão de dispositivos declarados inconstitucionais por Ação Direta de Inconstitucionalidade transitada e julgada;\nX - indicação de dispositivos não recepcionados pela Constituição Federal; e\nXI - declaração expressa de revogação de dispositivos implicitamente revogados por leis posteriores.\n§ 3o As providências a que se referem os incisos IX, X e XI, do § 2o, deverão ser expressa e fundadamente justificadas, com indicação precisa das fontes de informação que lhes serviram de base.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para a consolidação de que trata o art. 1o serão observados os seguintes procedimentos:\nI - o Poder Executivo ou o Poder Legislativo procederá ao levantamento da legislação municipal em vigor e formulará projeto de lei de consolidação de normas que tratem da mesma matéria ou de assuntos a ela vinculados, com a indicação precisa dos diplomas legais expressa ou implicitamente revogados; e\nII - a apreciação dos projetos de lei de consolidação pelo Poder Legislativo será feita na forma do Regimento Interno da Câmara Municipal, em procedimento simplificado, visando a dar celeridade aos trabalhos.\n§ 1o A Mesa Diretora da Câmara, qualquer membro ou Comissão da Câmara Municipal poderá formular projeto de lei de consolidação.\n§ 2o Observado o disposto no inciso II do caput, será também admitido projeto de lei de consolidação destinado exclusivamente à:\nI - declaração de revogação de leis e dispositivos implicitamente revogados ou cuja eficácia ou validade encontre-se prejudicada; e\nII - inclusão de dispositivos ou diplomas esparsos em leis preexistentes, revogando-se as disposições assim consolidadas nos mesmos termos do § 1o.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei Complementar entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 12 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 25, de 12 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
