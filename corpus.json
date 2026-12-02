@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rio-grande-do-sul/uruguaiana/acts",
+ "path": "brazil/rio-grande-do-sul/uruguaiana/acts",
+ "acts": 204,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Uruguaiana (SAPL)",
+ "name": "Uruguaiana",
+ "code": "BR-RS-URUGUAIANA",
+ "language": "pt",
+ "coverage": "204 acts, 204 dated versions from 2017-11-18 to 2024-09-19; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-11-18",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Uruguaiana (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
